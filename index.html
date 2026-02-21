@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#022c22" />
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>پامسٹری ایکسپرٹ - Palmistry Expert AI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@100..900&family=Amiri:wght@400;700&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              emerald: {
+                950: '#022c22',
+                900: '#064e3b',
+                800: '#065f46',
+              },
+              gold: {
+                500: '#d4af37',
+                600: '#b8860b',
+                700: '#8c701f',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      @font-face {
+        font-family: 'Jameel Noori Nastaleeq Kasheeda';
+        src: url('https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/fonts/jameel-noori-nastaleeq-kasheeda.ttf') format('truetype');
+        font-weight: normal;
+        font-style: normal;
+        font-display: swap;
+      }
+
+      body {
+        font-family: 'Jameel Noori Nastaleeq Kasheeda', 'Noto Nastaliq Urdu', 'Amiri', serif;
+        background-color: #022c22;
+        color: #f5f5f4;
+        overflow-x: hidden;
+        -webkit-tap-highlight-color: transparent;
+        touch-action: pan-y;
+        user-select: none;
+        -webkit-user-select: none;
+      }
+
+      .urdu-text { 
+        font-family: 'Jameel Noori Nastaleeq Kasheeda', 'Noto Nastaliq Urdu', serif;
+        line-height: 1.8;
+      }
+
+      .islamic-pattern {
+        background-image: radial-gradient(#d4af37 0.5px, transparent 0.5px);
+        background-size: 24px 24px;
+        opacity: 0.05;
+      }
+
+      ::-webkit-scrollbar { width: 4px; }
+      ::-webkit-scrollbar-track { background: #022c22; }
+      ::-webkit-scrollbar-thumb { background: #d4af37; border-radius: 10px; }
+      
+      input, button, select, textarea { 
+        outline: none !important; 
+        -webkit-appearance: none;
+      }
+      img { -webkit-user-drag: none; pointer-events: none; }
+      
+      @media (max-width: 640px) {
+        .urdu-text { font-size: 1.1em; }
+      }
+
+      @media print {
+        .no-print { display: none !important; }
+        body { background: white; color: black; }
+        .print-only { display: block !important; }
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://esm.sh/@google/genai@^1.41.0",
+    "lucide-react": "https://esm.sh/lucide-react@^0.564.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "jspdf": "https://esm.sh/jspdf@^2.5.1",
+    "html2canvas": "https://esm.sh/html2canvas@^1.4.1"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="antialiased">
+    <div class="islamic-pattern fixed inset-0 pointer-events-none"></div>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

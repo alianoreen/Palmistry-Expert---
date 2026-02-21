@@ -1,0 +1,7 @@
+{
+  "name": "Palmistry Expert - دست شناس",
+  "description": "An advanced Urdu palmistry application that analyzes palm lines, mounts, and signs to provide detailed astrological insights into past, present, and future.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
